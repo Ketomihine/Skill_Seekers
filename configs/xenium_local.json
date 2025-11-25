@@ -1,0 +1,57 @@
+{
+  "name": "xenium-local",
+  "description": "Xenium benchmarking docs (local mirror)",
+  "base_url": "http://127.0.0.1:9120/html/",
+  "start_urls": [
+    "http://127.0.0.1:9120/html/en/latest/end-to-end_pipeline_optimized.html",
+    "http://127.0.0.1:9120/html/en/latest/genindex.html",
+    "http://127.0.0.1:9120/html/en/latest/index.html",
+    "http://127.0.0.1:9120/html/en/latest/search.html",
+    "http://127.0.0.1:9120/html/en/latest/source/xb.html",
+    "http://127.0.0.1:9120/html/en/latest/xb.html",
+    "http://127.0.0.1:9120/html/en_latest_end-to-end_pipeline_optimized.html",
+    "http://127.0.0.1:9120/html/en_latest_index.html",
+    "http://127.0.0.1:9120/html/en_latest_xb.html"
+  ],
+  "selectors": {
+    "main_content": "article, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "guide": [
+      "getting-started",
+      "benchmark"
+    ],
+    "api": [
+      "reference"
+    ]
+  }
+}

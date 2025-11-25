@@ -1,0 +1,70 @@
+{
+  "name": "developing-heart-atlas-local",
+  "description": "Developing Heart Atlas 本地 notebooks（已批量从 ipynb 转 HTML），按图和补充材料分目录",
+  "base_url": "http://127.0.0.1:9161/",
+  "start_urls": [
+    "http://127.0.0.1:9161/",
+    "http://127.0.0.1:9161/notebooks_html/index.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig1_General_processing/index.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig1_General_processing/Visium/Visium_Intagration-Annotation/Visium_integration_no1_bbknn.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig2_Overview_of_cellular_niches_and_TissueTypist/index.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig2_Overview_of_cellular_niches_and_TissueTypist/tissuetypist_assess_VisiumHD.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig3_SAN_niche/index.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig3_SAN_niche/snMultime_no2_region-signatures.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig4_Cardiomyocytes/index.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig4_Cardiomyocytes/AtrialCardiomyocytes/Visium_mapping/c2l_pt1_reference.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig5_Trisomy21/index.html",
+    "http://127.0.0.1:9161/notebooks_html/Fig5_Trisomy21/no04_euploid-trisomy21_scVI.html",
+    "http://127.0.0.1:9161/notebooks_html/Supplementary_materials/index.html",
+    "http://127.0.0.1:9161/notebooks_html/Supplementary_materials/Epigenetic_stability/no2a_RNA-nhoods_scVI-embedding.html",
+    "http://127.0.0.1:9161/notebooks_html/Supplementary_materials/Macrophages/CellTypist_model_training_YS-MP.html"
+  ],
+  "selectors": {
+    "main_content": "div.jp-Notebook, body",
+    "title": "h1, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "figures": [
+      "Fig1",
+      "Fig2",
+      "Fig3",
+      "Fig4",
+      "Fig5"
+    ],
+    "supplementary": [
+      "Supplementary_materials"
+    ]
+  },
+  "notes": [
+    "先在下载目录起服务：python3 -m http.server 9161 --directory /Users/zhy/Desktop/downloaded_docs/Developing_heart_atlas-main",
+    "所有 .ipynb 已转到 notebooks_html/ 同目录结构；如重新转，请清空 notebooks_html/ 再运行 nbconvert"
+  ]
+}

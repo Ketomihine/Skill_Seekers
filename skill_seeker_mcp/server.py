@@ -201,7 +201,7 @@ async def list_tools() -> list[Tool]:
                     },
                     "enhance_local": {
                         "type": "boolean",
-                        "description": "Open terminal for local enhancement with Claude Code (default: false)",
+                        "description": "Open terminal for local enhancement with CCR Code (default: false)",
                         "default": False,
                     },
                     "skip_scrape": {

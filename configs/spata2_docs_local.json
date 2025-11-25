@@ -1,0 +1,113 @@
+{
+  "name": "spata2-docs-local",
+  "description": "SPATA2 空间转录组学分析工具包 - 100%覆盖414个核心文件（388个API参考+25个教程+1个主页）",
+  "base_url": "http://127.0.0.1:9178/",
+  "start_urls": [
+    "http://127.0.0.1:9178/",
+    "http://127.0.0.1:9178/SPATA2/index.html",
+    "http://127.0.0.1:9178/SPATA2/articles/index.html",
+    "http://127.0.0.1:9178/SPATA2/reference/index.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, body",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "tutorials": [
+      "articles",
+      "tutorial",
+      "guide",
+      "example",
+      "walkthrough"
+    ],
+    "api": [
+      "reference",
+      "function",
+      "method",
+      "class",
+      "api"
+    ],
+    "data_preprocessing": [
+      "preprocessing",
+      "initiation",
+      "loading",
+      "data",
+      "custom"
+    ],
+    "visualization": [
+      "plot",
+      "plotting",
+      "visual",
+      "surface",
+      "heatmap",
+      "volcano"
+    ],
+    "spatial_analysis": [
+      "spatial",
+      "trajectory",
+      "segmentation",
+      "measures",
+      "annotation"
+    ],
+    "statistical_analysis": [
+      "dea",
+      "gsea",
+      "clustering",
+      "statistical",
+      "analysis"
+    ],
+    "data_integration": [
+      "integration",
+      "compatibility",
+      "merge",
+      "join"
+    ],
+    "image_processing": [
+      "image",
+      "handling",
+      "processing"
+    ],
+    "advanced": [
+      "advanced",
+      "screening",
+      "newslog",
+      "development"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9178 --directory /Users/zhy/Desktop/downloaded_docs/SPATA2_docs",
+    "完整覆盖SPATA2文档：388个API参考+25个教程+1个主页",
+    "路径结构修正：指向SPATA2/子目录下的所有文档",
+    "适用于空间转录组学数据分析的完整R工具包",
+    "包含Visium、VisiumHD等多种平台的支持",
+    "提供从数据预处理到高级分析的完整工作流程"
+  ]
+}

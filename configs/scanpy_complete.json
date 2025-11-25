@@ -1,0 +1,146 @@
+{
+  "name": "scanpy-complete",
+  "description": "Scanpy 单细胞分析工具包 - 100%覆盖文档（API+教程+预处理+分析+可视化）",
+  "base_url": "http://127.0.0.1:9090/",
+  "start_urls": [
+    "http://127.0.0.1:9090/index.html",
+    "http://127.0.0.1:9090/api.html",
+    "http://127.0.0.1:9090/api/index.html",
+    "http://127.0.0.1:9090/api/classes.html",
+    "http://127.0.0.1:9090/api/generated/index.html",
+    "http://127.0.0.1:9090/installation.html",
+    "http://127.0.0.1:9090/tutorials.html",
+    "http://127.0.0.1:9090/how-to.html",
+    "http://127.0.0.1:9090/dev.html",
+    "http://127.0.0.1:9090/community.html",
+    "http://127.0.0.1:9090/ecosystem.html",
+    "http://127.0.0.1:9090/usage-principles.html",
+    "http://127.0.0.1:9090/references.html",
+    "http://127.0.0.1:9090/news.html"
+  ],
+  "selectors": {
+    "main_content": "article, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "api_reference": [
+      "api/",
+      "generated/"
+    ],
+    "api_plotting": [
+      "api/generated/scanpy.pl.",
+      "api/plotting",
+      "api/classes/scanpy.pl."
+    ],
+    "api_preprocessing": [
+      "api/preprocessing",
+      "api/generated/scanpy.pp.",
+      "api/pp."
+    ],
+    "api_tools": [
+      "api/tools",
+      "api/generated/scanpy.tl.",
+      "api/tl."
+    ],
+    "api_io": [
+      "api/io",
+      "api/get",
+      "api/queries",
+      "api/datasets"
+    ],
+    "api_metrics": [
+      "api/metrics"
+    ],
+    "api_settings": [
+      "api/settings"
+    ],
+    "api_deprecated": [
+      "api/deprecated",
+      "api/experimental"
+    ],
+    "api_generated_misc": [
+      "api/generated/classes/",
+      "DEFAULT_",
+      "MatrixPlot",
+      "StackedViolin",
+      "DotPlot"
+    ],
+    "external": [
+      "external/",
+      "scanpy.external."
+    ],
+    "guide_getting_started": [
+      "getting-set-up",
+      "installation",
+      "faq"
+    ],
+    "guide_dev": [
+      "dev/",
+      "contributors",
+      "documentation",
+      "testing",
+      "release",
+      "versioning",
+      "code",
+      "ci"
+    ],
+    "guide_community": [
+      "community",
+      "ecosystem"
+    ],
+    "tutorials_index": [
+      "tutorials/index",
+      "tutorials/index.html"
+    ],
+    "tutorials_use_cases": [
+      "tutorials/notebooks/use_cases"
+    ],
+    "tutorials_dev": [
+      "tutorials/notebooks/dev"
+    ],
+    "tutorials_external": [
+      "tutorials/notebooks/external"
+    ],
+    "tutorials_basic": [
+      "tutorials/notebooks/"
+    ],
+    "tutorials_api": [
+      "tutorials/index_api",
+      "tutorials/api"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9090 --directory /Users/zhy/Desktop/downloaded_docs/scanpy_docs",
+    "包含 API/教程/指南/开发者文档，排除 _sources/_static/_images/_downloads 及 .rst/.css/.js 等静态",
+    "code_blocks 选择器覆盖 Sphinx/Notebook 结构，提升代码提取率",
+    "max_pages=1000 提供足够余量，include=.html 确保完整抓取"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "name": "xenium-benchmarking-docs-local",
+  "description": "Xenium benchmarking 本地文档快照（全量 HTML）- 包含完整模块文档",
+  "base_url": "http://127.0.0.1:9185/",
+  "start_urls": [
+    "http://127.0.0.1:9185/en/latest/index.html",
+    "http://127.0.0.1:9185/en/latest/xb.html",
+    "http://127.0.0.1:9185/en/latest/end-to-end_pipeline_optimized.html",
+    "http://127.0.0.1:9185/en/latest/_modules/index.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/Spage_main.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/calculating.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/comparing.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/domain_identification.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/formatting.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/neighborhood.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/plotting.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/preprocessing.html",
+    "http://127.0.0.1:9185/en/latest/_modules/xb/simulating.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, body",
+    "title": "h1, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "main_documentation": [
+      "index",
+      "xb"
+    ],
+    "pipeline": [
+      "end-to-end_pipeline_optimized"
+    ],
+    "api_modules": [
+      "_modules"
+    ],
+    "core_functions": [
+      "calculating",
+      "comparing",
+      "domain_identification",
+      "formatting",
+      "neighborhood",
+      "plotting",
+      "preprocessing",
+      "simulating",
+      "Spage_main"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9185 --directory /Users/zhy/Desktop/downloaded_docs/xenium_benchmarking_docs",
+    "按 .html 全量抓取，排除静态资源和索引页面",
+    "包含所有19个主要HTML页面：主页、模块页、API文档",
+    "分类：main_documentation（主文档）、pipeline（流程）、api_modules（API模块）、core_functions（核心函数）"
+  ]
+}

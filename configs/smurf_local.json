@@ -1,0 +1,71 @@
+{
+  "name": "smurf-local",
+  "description": "SMURF docs, tutorials, and source code (local mirror)",
+  "base_url": "http://127.0.0.1:9140/",
+  "start_urls": [
+    "http://127.0.0.1:9140/md_html/Data_structure/index.html",
+    "http://127.0.0.1:9140/md_html/api/index.html",
+    "http://127.0.0.1:9140/md_html/api/smurf.html",
+    "http://127.0.0.1:9140/md_html/api/spatial_object.html",
+    "http://127.0.0.1:9140/md_html/index.html",
+    "http://127.0.0.1:9140/md_html/installation.html",
+    "http://127.0.0.1:9140/md_html/references.html",
+    "http://127.0.0.1:9140/md_html/release_notes/index.html",
+    "http://127.0.0.1:9140/md_html/tutorials/index.html",
+    "http://127.0.0.1:9140/notebooks_html/tutorials/notebooks/Tutorial_Mousebrian.html",
+    "http://127.0.0.1:9140/notebooks_html/tutorials/notebooks/Tutorial_Mousebrian_full.html",
+    "http://127.0.0.1:9140/notebooks_html/tutorials/notebooks/Tutorial_cell_segmentation.html",
+    "http://127.0.0.1:9140/notebooks_html/tutorials/notebooks/unroll_example.html",
+    "http://127.0.0.1:9140/code_html/docs/conf.html",
+    "http://127.0.0.1:9140/code_html/setup.html",
+    "http://127.0.0.1:9140/code_html/smurf/__helper__.html",
+    "http://127.0.0.1:9140/code_html/smurf/__init__.html",
+    "http://127.0.0.1:9140/code_html/smurf/model.html",
+    "http://127.0.0.1:9140/code_html/smurf/spatial_object.html",
+    "http://127.0.0.1:9140/code_html/smurf/split.html",
+    "http://127.0.0.1:9140/code_html/smurf/unroll.html"
+  ],
+  "selectors": {
+    "main_content": "article, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "docs": [
+      "md_html"
+    ],
+    "tutorials": [
+      "notebooks_html"
+    ],
+    "code": [
+      "code_html"
+    ]
+  }
+}

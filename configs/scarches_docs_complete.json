@@ -1,0 +1,139 @@
+{
+  "name": "scarches-docs-complete",
+  "description": "scArches 单细胞架构搜索工具包 - 100%覆盖文档（模型迁移+参考映射+手术管线）",
+  "base_url": "http://127.0.0.1:9000/",
+  "start_urls": [
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_index.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_installation.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_about.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_index.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_examples_index.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_tutorials_index.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_training_tips_index.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_data.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_dataset.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_models.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_plots.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_plotting.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_tools.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_utils.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_api_zenodo.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_scvi_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_scanvi_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_totalvi_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_trvae_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_scpoli_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_expimap_surgery_pipeline_basic.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_expimap_surgery_pipeline_advanced.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_hlca_map_classify.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_multigrate.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_scgen_map_query.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_scpoli_ATAC.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_treeArches_identifying_new_ct.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_treeArches_pbmc.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_mvTCR_borcherding.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_reference_building_from_scratch.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_training_tips.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_training_tips_batch_selection.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_training_tips_hyperparameter_tuning.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_tutorials_index.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_tutorials_scvi_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_tutorials_scanvi_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_tutorials_totalvi_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_tutorials_trvae_surgery_pipeline.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_tutorials_expimap_surgery_pipeline_basic.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_tutorials_expimap_surgery_pipeline_advanced.html",
+    "http://127.0.0.1:9000/sc_best_practices/scarches_docs/en_latest_SageNet_mouse_embryo.html"
+  ],
+  "selectors": {
+    "main_content": "article, main, section, div[role='main'], body",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "getting_started": [
+      "installation",
+      "getting_started",
+      "overview",
+      "about",
+      "index"
+    ],
+    "tutorials": [
+      "tutorial",
+      "tutorials",
+      "pipeline",
+      "case",
+      "example"
+    ],
+    "api": [
+      "api_",
+      "api",
+      "reference"
+    ],
+    "models": [
+      "scvi",
+      "scanvi",
+      "totalvi",
+      "trvae",
+      "scpoli",
+      "expimap",
+      "multigrate",
+      "scgen",
+      "treeArches"
+    ],
+    "surgery": [
+      "surgery_pipeline",
+      "map_classify",
+      "map_query"
+    ],
+    "advanced": [
+      "advanced",
+      "training_tips",
+      "batch_selection",
+      "hyperparameter_tuning",
+      "building_from_scratch"
+    ],
+    "applications": [
+      "ATAC",
+      "mvTCR",
+      "SageNet",
+      "hlca"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9000 --directory /Users/zhy/Desktop/downloaded_docs",
+    "scArches是单细胞架构搜索和迁移学习框架",
+    "支持模型迁移、参考映射、手术管线等高级功能",
+    "包含scVI、scANVI、totalVI、trVAE、scPoli、Expimap等模型",
+    "提供完整的手术管线(Surgery Pipelines)用于模型微调",
+    "适用于跨数据集整合、细胞类型注释、轨迹分析等任务",
+    "100%覆盖所有核心文档、教程和API参考"
+  ]
+}

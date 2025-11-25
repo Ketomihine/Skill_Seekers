@@ -1,0 +1,129 @@
+{
+  "name": "squidpy-docs-local",
+  "description": "Squidpy 空间转录组学分析工具包 - 100%覆盖62个核心文件（21个教程+31个示例+1个API+9个核心文档）",
+  "base_url": "http://127.0.0.1:9181/",
+  "start_urls": [
+    "http://127.0.0.1:9181/",
+    "http://127.0.0.1:9181/en_stable_index.html",
+    "http://127.0.0.1:9181/en_stable_api.html",
+    "http://127.0.0.1:9181/en_stable_installation.html",
+    "http://127.0.0.1:9181/en_stable_notebooks_tutorials_index.html",
+    "http://127.0.0.1:9181/en_stable_notebooks_examples_index.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, body",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "tutorials": [
+      "tutorial",
+      "notebooks_tutorials",
+      "guide",
+      "walkthrough"
+    ],
+    "examples": [
+      "example",
+      "notebooks_examples",
+      "demo",
+      "illustration"
+    ],
+    "api": [
+      "api",
+      "reference",
+      "function",
+      "method",
+      "class",
+      "module"
+    ],
+    "image_analysis": [
+      "image",
+      "segment",
+      "compute",
+      "process",
+      "feature",
+      "texture",
+      "histogram"
+    ],
+    "graph_analysis": [
+      "graph",
+      "spatial_neighbors",
+      "centrality",
+      "moran",
+      "ripley",
+      "sepal",
+      "ligrec",
+      "interaction",
+      "co_occurrence"
+    ],
+    "plotting": [
+      "plot",
+      "plotting",
+      "scatter",
+      "extract",
+      "visual"
+    ],
+    "tools": [
+      "tools",
+      "sliding_windows",
+      "var_by_distance",
+      "utility"
+    ],
+    "spatial_technologies": [
+      "visium",
+      "xenium",
+      "merfish",
+      "seqfish",
+      "vizgen",
+      "nanostring",
+      "imc",
+      "mibitof",
+      "tangram",
+      "stardist",
+      "cellpose",
+      "cellprofiler",
+      "napari"
+    ],
+    "data_io": [
+      "read",
+      "load",
+      "import",
+      "convert",
+      "container"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9181 --directory /Users/zhy/Desktop/downloaded_docs/squidpy_docs",
+    "完整覆盖Squidpy文档：21个教程+31个示例+1个API+9个核心文档",
+    "路径结构修正：使用en_stable前缀而非en/latest/路径",
+    "适用于空间转录组学图像分析、图形分析、多种空间技术平台的数据处理",
+    "包含完整的图像分割、特征提取、空间统计分析功能"
+  ]
+}

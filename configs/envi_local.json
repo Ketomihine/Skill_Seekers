@@ -1,0 +1,64 @@
+{
+  "name": "envi-local",
+  "description": "ENVI documentation, tutorials, and source (local)",
+  "base_url": "http://127.0.0.1:9040/",
+  "start_urls": [
+    "http://127.0.0.1:9040/docs_html/ENVI.html",
+    "http://127.0.0.1:9040/docs_html/genindex.html",
+    "http://127.0.0.1:9040/docs_html/index.html",
+    "http://127.0.0.1:9040/docs_html/search.html",
+    "http://127.0.0.1:9040/docs_html/tutorial/MOp_MERFISH_tutorial.html",
+    "http://127.0.0.1:9040/docs_html/utils.html",
+    "http://127.0.0.1:9040/notebooks_html/MOp_MERFISH_tutorial.html",
+    "http://127.0.0.1:9040/py_html/docs/source/conf.html",
+    "http://127.0.0.1:9040/py_html/scenvi/ENVI.html",
+    "http://127.0.0.1:9040/py_html/scenvi/__init__.html",
+    "http://127.0.0.1:9040/py_html/scenvi/_dists.html",
+    "http://127.0.0.1:9040/py_html/scenvi/utils.html",
+    "http://127.0.0.1:9040/py_html/tests/test_ENVI.html"
+  ],
+  "selectors": {
+    "main_content": "article, div.document, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "docs": [
+      "docs",
+      "guide"
+    ],
+    "tutorials": [
+      "tutorial"
+    ],
+    "code": [
+      "py_html"
+    ]
+  }
+}

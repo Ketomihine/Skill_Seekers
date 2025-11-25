@@ -74,6 +74,8 @@ class DocToSkillConverter:
         self.base_url = config['base_url']
         self.dry_run = dry_run
         self.resume = resume
+        # 可选：关闭自动发现链接，只抓取 start_urls
+        self.discover_links = config.get('discover_links', True)
 
         # Paths
         self.data_dir = f"output/{self.name}_data"
@@ -219,7 +221,7 @@ class DocToSkillConverter:
         # Find main content
         main_selector = selectors.get('main_content', 'div[role="main"]')
         main = soup.select_one(main_selector)
-        
+
         if not main:
             logger.warning("⚠ No content: %s", url)
             return page
@@ -255,16 +257,17 @@ class DocToSkillConverter:
             text = self.clean_text(p.get_text())
             if text and len(text) > 20:  # Skip very short paragraphs
                 paragraphs.append(text)
-        
+
         page['content'] = '\n\n'.join(paragraphs)
         
         # Extract links
-        for link in main.find_all('a', href=True):
-            href = urljoin(url, link['href'])
-            # Strip anchor fragments to avoid treating #anchors as separate pages
-            href = href.split('#')[0]
-            if self.is_valid_url(href) and href not in page['links']:
-                page['links'].append(href)
+        if self.discover_links:
+            for link in main.find_all('a', href=True):
+                href = urljoin(url, link['href'])
+                # Strip anchor fragments to avoid treating #anchors as separate pages
+                href = href.split('#')[0]
+                if self.is_valid_url(href) and href not in page['links']:
+                    page['links'].append(href)
         
         return page
 
@@ -324,14 +327,24 @@ class DocToSkillConverter:
                 return lang
 
         # Heuristic detection
-        if 'import ' in code and 'from ' in code:
+        # Python detection - improved logic
+        python_indicators = [
+            'import ', 'from ', 'def ', 'class ', 'print(', 'plt.', 'pd.', 'np.', 'sc.',
+            'adata', '.shape', '.values', 'sc.pp.', 'sc.tl.', 'sc.pl.',
+            'sns.', 'plt.show()', 'fig, ax =', 'matplotlib', 'seaborn'
+        ]
+        if any(indicator in code for indicator in python_indicators):
             return 'python'
-        if 'const ' in code or 'let ' in code or '=>' in code:
+
+        # JavaScript detection
+        if 'const ' in code or 'let ' in code or '=>' in code or 'function(' in code:
             return 'javascript'
+
+        # GDScript detection
         if 'func ' in code and 'var ' in code:
             return 'gdscript'
-        if 'def ' in code and ':' in code:
-            return 'python'
+
+        # C++ detection
         if '#include' in code or 'int main' in code:
             return 'cpp'
 
@@ -401,9 +414,10 @@ class DocToSkillConverter:
                     self.pages.append(page)
 
                     # Add new URLs
-                    for link in page['links']:
-                        if link not in self.visited_urls and link not in self.pending_urls:
-                            self.pending_urls.append(link)
+                    if self.discover_links:
+                        for link in page['links']:
+                            if link not in self.visited_urls and link not in self.pending_urls:
+                                self.pending_urls.append(link)
             else:
                 # Single-threaded mode (no lock needed)
                 logger.info("  %s", url)
@@ -411,9 +425,10 @@ class DocToSkillConverter:
                 self.pages.append(page)
 
                 # Add new URLs
-                for link in page['links']:
-                    if link not in self.visited_urls and link not in self.pending_urls:
-                        self.pending_urls.append(link)
+                if self.discover_links:
+                    for link in page['links']:
+                        if link not in self.visited_urls and link not in self.pending_urls:
+                            self.pending_urls.append(link)
 
             # Rate limiting
             rate_limit = self.config.get('rate_limit', DEFAULT_RATE_LIMIT)
@@ -944,31 +959,49 @@ class DocToSkillConverter:
         return categories
     
     def infer_categories(self, pages: List[Dict[str, Any]]) -> Dict[str, List[str]]:
-        """Infer categories from URL patterns (IMPROVED)"""
+        """Infer categories from URL patterns (IMPROVED, with prefix filtering)"""
         url_segments: defaultdict[str, int] = defaultdict(int)
-        
+
+        # Common segments that shouldn't drive categorization
+        ignore_segments = {
+            'archr_scrape', 'downloaded_docs', 'bookdown', 'main',
+            'html', 'docs', 'en', 'stable', 'latest', 'index', 'index.html'
+        }
+
         for page in pages:
             path = urlparse(page['url']).path
-            segments = [s for s in path.split('/') if s and s not in ['en', 'stable', 'latest', 'docs']]
-            
+            segments = [s for s in path.split('/') if s and s not in ignore_segments]
+
             for seg in segments:
                 url_segments[seg] += 1
-        
+
         # Top segments become categories
         top_segments = sorted(url_segments.items(), key=lambda x: x[1], reverse=True)[:8]
-        
+
         categories = {}
         for seg, count in top_segments:
             if count >= 3:  # At least 3 pages
                 categories[seg] = [seg]
-        
-        # Add common defaults
-        if 'tutorial' not in categories and any('tutorial' in url for url in [p['url'] for p in pages]):
-            categories['tutorials'] = ['tutorial', 'guide', 'getting-started']
-        
-        if 'api' not in categories and any('api' in url or 'reference' in url for url in [p['url'] for p in pages]):
-            categories['api'] = ['api', 'reference', 'class']
-        
+
+        urls = [p['url'] for p in pages]
+        titles = [p.get('title', '') for p in pages]
+
+        # Add common defaults based on content patterns
+        if 'tutorials' not in categories and any(k in u for u in urls for k in ['tutorial', 'guide']):
+            categories['tutorials'] = ['tutorial', 'guide', 'walkthrough', 'plotting', 'visualizing']
+
+        if 'getting_started' not in categories and any(k in u for u in urls for k in ['getting-started', 'getting-set-up']):
+            categories['getting_started'] = ['getting-started', 'getting-set-up', 'testing-your-archr-installation', 'why-use-archr', 'what-is-an-arrow-file']
+
+        if 'analysis' not in categories and any(k in u or k in t.lower() for u, t in zip(urls, titles) for k in ['analysis', 'integration', 'trajectory', 'clustering', 'lsi', 'harmony']):
+            categories['analysis'] = ['analysis', 'trajectory', 'integration', 'clustering', 'lsi', 'harmony', 'peak', 'deviation', 'footprint']
+
+        if 'reference' not in categories and any('reference' in u for u in urls):
+            categories['reference'] = ['reference_']
+
+        if 'api' not in categories and any(k in u for u in urls for k in ['api', 'reference']):
+            categories['api'] = ['api', 'reference', 'class', 'function']
+
         return categories
     
     def generate_quick_reference(self, pages: List[Dict[str, Any]]) -> List[Dict[str, str]]:
@@ -1009,26 +1042,26 @@ class DocToSkillConverter:
             # Table of contents from headings
             if page.get('headings'):
                 lines.append("**Contents:**")
-                for h in page['headings'][:10]:
+                for h in page['headings']:
                     level = int(h['level'][1]) if len(h['level']) > 1 else 1
                     indent = "  " * max(0, level - 2)
                     lines.append(f"{indent}- {h['text']}")
                 lines.append("")
             
-            # Content (NO TRUNCATION)
+            # Content
             if page.get('content'):
                 lines.append(page['content'])
                 lines.append("")
 
-            # Code examples with language (NO TRUNCATION)
+            # Code examples with language
             if page.get('code_samples'):
                 lines.append("**Examples:**\n")
-                for i, sample in enumerate(page['code_samples'][:4], 1):
+                for i, sample in enumerate(page['code_samples'], 1):
                     lang = sample.get('language', 'unknown')
                     code = sample.get('code', sample if isinstance(sample, str) else '')
                     lines.append(f"Example {i} ({lang}):")
                     lines.append(f"```{lang}")
-                    lines.append(code)  # Full code, no truncation
+                    lines.append(code)
                     lines.append("```\n")
             
             lines.append("---\n")
@@ -1498,7 +1531,7 @@ def setup_argument_parser() -> argparse.ArgumentParser:
     parser.add_argument('--enhance', action='store_true',
                        help='Enhance SKILL.md using Claude API after building (requires API key)')
     parser.add_argument('--enhance-local', action='store_true',
-                       help='Enhance SKILL.md using Claude Code in new terminal (no API key needed)')
+                       help='Enhance SKILL.md using CCR Code in new terminal (no API key needed)')
     parser.add_argument('--api-key', type=str,
                        help='Anthropic API key for --enhance (or set ANTHROPIC_API_KEY)')
     parser.add_argument('--resume', action='store_true',
@@ -1687,11 +1720,11 @@ def execute_scraping_and_building(config: Dict[str, Any], args: argparse.Namespa
 
 
 def execute_enhancement(config: Dict[str, Any], args: argparse.Namespace) -> None:
-    """Execute optional SKILL.md enhancement with Claude.
+    """Execute optional SKILL.md enhancement with Claude API or CCR Code.
 
     Supports two enhancement modes:
     1. API-based enhancement (requires ANTHROPIC_API_KEY)
-    2. Local enhancement using Claude Code (no API key needed)
+    2. Local enhancement using CCR Code (no API key needed)
 
     Prints appropriate messages and suggestions based on whether
     enhancement was requested and whether it succeeded.
@@ -1726,10 +1759,10 @@ def execute_enhancement(config: Dict[str, Any], args: argparse.Namespace) -> Non
             logger.warning("\n⚠ enhance_skill.py not found. Run manually:")
             logger.info("  python3 cli/enhance_skill.py output/%s/", config['name'])
 
-    # Optional enhancement with Claude Code (local, no API key)
+    # Optional enhancement with CCR Code (local, no API key)
     if args.enhance_local:
         logger.info("\n" + "=" * 60)
-        logger.info("ENHANCING SKILL.MD WITH CLAUDE CODE (LOCAL)")
+        logger.info("ENHANCING SKILL.MD WITH CCR CODE (LOCAL)")
         logger.info("=" * 60 + "\n")
 
         try:
@@ -1747,11 +1780,11 @@ def execute_enhancement(config: Dict[str, Any], args: argparse.Namespace) -> Non
 
     # Suggest enhancement if not done
     if not args.enhance and not args.enhance_local:
-        logger.info("\n💡 Optional: Enhance SKILL.md with Claude:")
-        logger.info("  API-based:  python3 cli/enhance_skill.py output/%s/", config['name'])
+        logger.info("\n💡 Optional: Enhance SKILL.md automatically:")
+        logger.info("  Claude API: python3 cli/enhance_skill.py output/%s/", config['name'])
         logger.info("              or re-run with: --enhance")
-        logger.info("  Local (no API key): python3 cli/enhance_skill_local.py output/%s/", config['name'])
-        logger.info("                      or re-run with: --enhance-local")
+        logger.info("  CCR Code (local): python3 cli/enhance_skill_local.py output/%s/", config['name'])
+        logger.info("                    or re-run with: --enhance-local")
 
 
 def main() -> None:

@@ -1,0 +1,79 @@
+{
+  "name": "cellchat-pkg-local",
+  "description": "CellChat 包源码随附的本地教程 + Rd 转换的函数文档 + R 源码 HTML",
+  "base_url": "http://127.0.0.1:9160/",
+  "start_urls": [
+    "http://127.0.0.1:9160/tutorial/CellChat-vignette.html",
+    "http://127.0.0.1:9160/tutorial/CellChat_analysis_of_multiple_spatial_transcriptomics_datasets.html",
+    "http://127.0.0.1:9160/tutorial/CellChat_analysis_of_spatial_multiomics_data.html",
+    "http://127.0.0.1:9160/tutorial/CellChat_analysis_of_spatial_transcriptomics_data.html",
+    "http://127.0.0.1:9160/tutorial/Comparison_analysis_of_multiple_datasets.html",
+    "http://127.0.0.1:9160/tutorial/Comparison_analysis_of_multiple_datasets_with_different_cellular_compositions.html",
+    "http://127.0.0.1:9160/tutorial/FAQ_on_applying_CellChat_to_spatial_transcriptomics_data.html",
+    "http://127.0.0.1:9160/tutorial/Interface_with_other_single-cell_analysis_toolkits.html",
+    "http://127.0.0.1:9160/tutorial/Update-CellChatDB.html",
+    "http://127.0.0.1:9160/tutorials_html/CellChat-vignette.html",
+    "http://127.0.0.1:9160/tutorials_html/Comparison_analysis_of_multiple_datasets.html",
+    "http://127.0.0.1:9160/tutorials_html/Comparison_analysis_of_multiple_datasets_with_different_cellular_compositions.html",
+    "http://127.0.0.1:9160/tutorials_html/CellChat_analysis_of_multiple_spatial_transcriptomics_datasets.html",
+    "http://127.0.0.1:9160/tutorials_html/CellChat_analysis_of_spatial_transcriptomics_data.html",
+    "http://127.0.0.1:9160/notebooks_html/CellChat-vignette.html",
+    "http://127.0.0.1:9160/notebooks_html/Comparison_analysis_of_multiple_datasets.html",
+    "http://127.0.0.1:9160/notebooks_html/Comparison_analysis_of_multiple_datasets_with_different_cellular_compositions.html",
+    "http://127.0.0.1:9160/notebooks_html/CellChat_analysis_of_multiple_spatial_transcriptomics_datasets.html",
+    "http://127.0.0.1:9160/notebooks_html/CellChat_analysis_of_spatial_transcriptomics_data.html",
+    "http://127.0.0.1:9160/man_html/CellChat-package.html",
+    "http://127.0.0.1:9160/man_html/CellChat-class.html",
+    "http://127.0.0.1:9160/man_html/addMeta.html",
+    "http://127.0.0.1:9160/man_html/netVisual.html",
+    "http://127.0.0.1:9160/man_html/computeCommunProb.html",
+    "http://127.0.0.1:9160/man_html/identifyEnrichedInteractions.html",
+    "http://127.0.0.1:9160/r_html/analysis.html",
+    "http://127.0.0.1:9160/r_html/modeling.html",
+    "http://127.0.0.1:9160/r_html/utilities.html",
+    "http://127.0.0.1:9160/src_html/CellChat_Rcpp.html",
+    "http://127.0.0.1:9160/src_html/RcppExports.html"
+  ],
+  "selectors": {
+    "main_content": "div#main, main, article, body",
+    "title": "h1, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "tutorials": [
+      "tutorial",
+      "vignette"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9160 --directory /Users/zhy/Desktop/downloaded_docs/CellChat-main",
+    "man/*.Rd 已转换到 man_html/，R/*.R 已转换到 r_html/；如重新转换，请先清理对应目录或覆盖写入"
+  ]
+}

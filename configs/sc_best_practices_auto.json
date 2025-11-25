@@ -1,0 +1,240 @@
+{
+  "name": "sc-best-practices-auto",
+  "description": "单细胞分析最佳实践集合——目录索引自动发现，完整抓取HTML/MD与代码块",
+  "base_url": "http://127.0.0.1:9172/",
+  "discover_links": false,
+  "start_urls": [
+    "http://127.0.0.1:9172/sc_docs/acknowledgements.html",
+    "http://127.0.0.1:9172/sc_docs/air_repertoire_clonotype.html",
+    "http://127.0.0.1:9172/sc_docs/air_repertoire_ir_profiling.html",
+    "http://127.0.0.1:9172/sc_docs/air_repertoire_multimodal_integration.html",
+    "http://127.0.0.1:9172/sc_docs/air_repertoire_specificity.html",
+    "http://127.0.0.1:9172/sc_docs/cellular_structure_annotation.html",
+    "http://127.0.0.1:9172/sc_docs/cellular_structure_clustering.html",
+    "http://127.0.0.1:9172/sc_docs/cellular_structure_integration.html",
+    "http://127.0.0.1:9172/sc_docs/chromatin_accessibility_gene_regulatory_networks_atac.html",
+    "http://127.0.0.1:9172/sc_docs/chromatin_accessibility_introduction.html",
+    "http://127.0.0.1:9172/sc_docs/chromatin_accessibility_quality_control.html",
+    "http://127.0.0.1:9172/sc_docs/conditions_compositional.html",
+    "http://127.0.0.1:9172/sc_docs/conditions_differential_gene_expression.html",
+    "http://127.0.0.1:9172/sc_docs/conditions_gsea_pathway.html",
+    "http://127.0.0.1:9172/sc_docs/conditions_perturbation_modeling.html",
+    "http://127.0.0.1:9172/sc_docs/deconvolution_bulk_deconvolution.html",
+    "http://127.0.0.1:9172/sc_docs/glossary.html",
+    "http://127.0.0.1:9172/sc_docs/index.html",
+    "http://127.0.0.1:9172/sc_docs/introduction_analysis_tools.html",
+    "http://127.0.0.1:9172/sc_docs/introduction_interoperability.html",
+    "http://127.0.0.1:9172/sc_docs/introduction_prior_art.html",
+    "http://127.0.0.1:9172/sc_docs/introduction_raw_data_processing.html",
+    "http://127.0.0.1:9172/sc_docs/introduction_scrna_seq.html",
+    "http://127.0.0.1:9172/sc_docs/mechanisms_cell_cell_communication.html",
+    "http://127.0.0.1:9172/sc_docs/mechanisms_gene_regulatory_networks.html",
+    "http://127.0.0.1:9172/sc_docs/multimodal_integration_advanced_integration.html",
+    "http://127.0.0.1:9172/sc_docs/multimodal_integration_paired_integration.html",
+    "http://127.0.0.1:9172/sc_docs/outlook.html",
+    "http://127.0.0.1:9172/sc_docs/preamble.html",
+    "http://127.0.0.1:9172/sc_docs/preprocessing_visualization_dimensionality_reduction.html",
+    "http://127.0.0.1:9172/sc_docs/preprocessing_visualization_feature_selection.html",
+    "http://127.0.0.1:9172/sc_docs/preprocessing_visualization_normalization.html",
+    "http://127.0.0.1:9172/sc_docs/preprocessing_visualization_quality_control.html",
+    "http://127.0.0.1:9172/sc_docs/reproducibility_introduction.html",
+    "http://127.0.0.1:9172/sc_docs/spatial_deconvolution.html",
+    "http://127.0.0.1:9172/sc_docs/spatial_domains.html",
+    "http://127.0.0.1:9172/sc_docs/spatial_imputation.html",
+    "http://127.0.0.1:9172/sc_docs/spatial_introduction.html",
+    "http://127.0.0.1:9172/sc_docs/spatial_neighborhood.html",
+    "http://127.0.0.1:9172/sc_docs/spatial_spatially_variable_genes.html",
+    "http://127.0.0.1:9172/sc_docs/surface_protein_annotation.html",
+    "http://127.0.0.1:9172/sc_docs/surface_protein_batch_correction.html",
+    "http://127.0.0.1:9172/sc_docs/surface_protein_dimensionality_reduction.html",
+    "http://127.0.0.1:9172/sc_docs/surface_protein_doublet_detection.html",
+    "http://127.0.0.1:9172/sc_docs/surface_protein_normalization.html",
+    "http://127.0.0.1:9172/sc_docs/surface_protein_quality_control.html",
+    "http://127.0.0.1:9172/sc_docs/trajectories_lineage_tracing.html",
+    "http://127.0.0.1:9172/sc_docs/trajectories_pseudotemporal.html",
+    "http://127.0.0.1:9172/sc_docs/trajectories_rna_velocity.html"
+  ],
+  "selectors": {
+    "main_content": "article.bd-article, main .bd-article, main, article, section, div[role='main'], body, .document",
+    "title": "h1, h2, title",
+    "code_blocks": "div[class*='highlight'] pre, .cell_input pre, div.jp-Notebook pre, pre.literal-block, pre, code, .sourceCode"
+  },
+  "url_patterns": {
+    "include": [
+      ".html",
+      ".md"
+    ],
+    "exclude": [
+      ".css",
+      ".js",
+      ".txt",
+      ".json",
+      ".ipynb",
+      ".xml",
+      ".pdf",
+      ".rst",
+      "_images",
+      "_images_",
+      "_static",
+      "_sources",
+      "_downloads"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "acknowledgements": [
+      "acknowledgements"
+    ],
+    "air_repertoire_clonotype": [
+      "air_repertoire_clonotype"
+    ],
+    "air_repertoire_ir_profiling": [
+      "air_repertoire_ir_profiling"
+    ],
+    "air_repertoire_multimodal_integration": [
+      "air_repertoire_multimodal_integration"
+    ],
+    "air_repertoire_specificity": [
+      "air_repertoire_specificity"
+    ],
+    "cellular_structure_annotation": [
+      "cellular_structure_annotation"
+    ],
+    "cellular_structure_clustering": [
+      "cellular_structure_clustering"
+    ],
+    "cellular_structure_integration": [
+      "cellular_structure_integration"
+    ],
+    "chromatin_accessibility_gene_regulatory_networks_atac": [
+      "chromatin_accessibility_gene_regulatory_networks_atac"
+    ],
+    "chromatin_accessibility_introduction": [
+      "chromatin_accessibility_introduction"
+    ],
+    "chromatin_accessibility_quality_control": [
+      "chromatin_accessibility_quality_control"
+    ],
+    "conditions_compositional": [
+      "conditions_compositional"
+    ],
+    "conditions_differential_gene_expression": [
+      "conditions_differential_gene_expression"
+    ],
+    "conditions_gsea_pathway": [
+      "conditions_gsea_pathway"
+    ],
+    "conditions_perturbation_modeling": [
+      "conditions_perturbation_modeling"
+    ],
+    "deconvolution_bulk_deconvolution": [
+      "deconvolution_bulk_deconvolution"
+    ],
+    "glossary": [
+      "glossary"
+    ],
+    "index": [
+      "index"
+    ],
+    "introduction_analysis_tools": [
+      "introduction_analysis_tools"
+    ],
+    "introduction_interoperability": [
+      "introduction_interoperability"
+    ],
+    "introduction_prior_art": [
+      "introduction_prior_art"
+    ],
+    "introduction_raw_data_processing": [
+      "introduction_raw_data_processing"
+    ],
+    "introduction_scrna_seq": [
+      "introduction_scrna_seq"
+    ],
+    "mechanisms_cell_cell_communication": [
+      "mechanisms_cell_cell_communication"
+    ],
+    "mechanisms_gene_regulatory_networks": [
+      "mechanisms_gene_regulatory_networks"
+    ],
+    "multimodal_integration_advanced_integration": [
+      "multimodal_integration_advanced_integration"
+    ],
+    "multimodal_integration_paired_integration": [
+      "multimodal_integration_paired_integration"
+    ],
+    "outlook": [
+      "outlook"
+    ],
+    "preamble": [
+      "preamble"
+    ],
+    "preprocessing_visualization_dimensionality_reduction": [
+      "preprocessing_visualization_dimensionality_reduction"
+    ],
+    "preprocessing_visualization_feature_selection": [
+      "preprocessing_visualization_feature_selection"
+    ],
+    "preprocessing_visualization_normalization": [
+      "preprocessing_visualization_normalization"
+    ],
+    "preprocessing_visualization_quality_control": [
+      "preprocessing_visualization_quality_control"
+    ],
+    "reproducibility_introduction": [
+      "reproducibility_introduction"
+    ],
+    "spatial_deconvolution": [
+      "spatial_deconvolution"
+    ],
+    "spatial_domains": [
+      "spatial_domains"
+    ],
+    "spatial_imputation": [
+      "spatial_imputation"
+    ],
+    "spatial_introduction": [
+      "spatial_introduction"
+    ],
+    "spatial_neighborhood": [
+      "spatial_neighborhood"
+    ],
+    "spatial_spatially_variable_genes": [
+      "spatial_spatially_variable_genes"
+    ],
+    "surface_protein_annotation": [
+      "surface_protein_annotation"
+    ],
+    "surface_protein_batch_correction": [
+      "surface_protein_batch_correction"
+    ],
+    "surface_protein_dimensionality_reduction": [
+      "surface_protein_dimensionality_reduction"
+    ],
+    "surface_protein_doublet_detection": [
+      "surface_protein_doublet_detection"
+    ],
+    "surface_protein_normalization": [
+      "surface_protein_normalization"
+    ],
+    "surface_protein_quality_control": [
+      "surface_protein_quality_control"
+    ],
+    "trajectories_lineage_tracing": [
+      "trajectories_lineage_tracing"
+    ],
+    "trajectories_pseudotemporal": [
+      "trajectories_pseudotemporal"
+    ],
+    "trajectories_rna_velocity": [
+      "trajectories_rna_velocity"
+    ]
+  },
+  "notes": [
+    "在下载目录启动服务：python3 -m http.server 9172 --directory /Users/zhy/Desktop/downloaded_docs/sc_best_practices",
+    "通过目录索引自动发现 sc_docs/ 下的所有 HTML（含 _images_*.png.html 可视化）",
+    "code_blocks 选择器覆盖 highlight-ipython3/highlight-r、.cell_input、Notebook pre 等结构，确保 Python/R 代码被提取",
+    "当前配置已排除 _images_ 页面与静态资源，仅抓取正文/MD 文档与代码。如需图片可移除 exclude 中的 _images_ 规则"
+  ]
+}

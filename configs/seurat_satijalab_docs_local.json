@@ -1,0 +1,169 @@
+{
+  "name": "seurat-satijalab-docs-local",
+  "description": "Seurat v5 单细胞RNA测序分析完整文档 - 精选核心文档覆盖关键功能",
+  "base_url": "http://127.0.0.1:9110/",
+  "start_urls": [
+    "http://127.0.0.1:9110/articles_get_started.html",
+    "http://127.0.0.1:9110/articles_install_v5.html",
+    "http://127.0.0.1:9110/articles_seurat5_bpcells_interaction_vignette.html",
+    "http://127.0.0.1:9110/articles_seurat5_integration.html",
+    "http://127.0.0.1:9110/articles_integration_introduction.html",
+    "http://127.0.0.1:9110/articles_multimodal_vignette.html",
+    "http://127.0.0.1:9110/articles_sctransform_vignette.html",
+    "http://127.0.0.1:9110/articles_essential_commands.html",
+    "http://127.0.0.1:9110/articles_seurat5_spatial_vignette.html",
+    "http://127.0.0.1:9110/articles_seurat5_spatial_vignette_2.html",
+    "http://127.0.0.1:9110/articles_seurat5_integration_bridge.html",
+    "http://127.0.0.1:9110/articles_weighted_nearest_neighbor_analysis.html",
+    "http://127.0.0.1:9110/articles_seurat5_atacseq_integration_vignette.html",
+    "http://127.0.0.1:9110/articles_pbmc3k_tutorial.html",
+    "http://127.0.0.1:9110/articles_visualization_vignette.html",
+    "http://127.0.0.1:9110/reference_seurat-package.html",
+    "http://127.0.0.1:9110/reference_createobject.html",
+    "http://127.0.0.1:9110/reference_sctransform.html",
+    "http://127.0.0.1:9110/reference_runpca.html",
+    "http://127.0.0.1:9110/reference_findneighbors.html",
+    "http://127.0.0.1:9110/reference_findclusters.html",
+    "http://127.0.0.1:9110/reference_runumap.html",
+    "http://127.0.0.1:9110/reference_dimplot.html",
+    "http://127.0.0.1:9110/reference_featureplot.html",
+    "http://127.0.0.1:9110/reference_vlnplot.html",
+    "http://127.0.0.1:9110/reference_dofindmarkers.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, body, .contents",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "tutorials": [
+      "articles",
+      "tutorial",
+      "guide",
+      "vignette",
+      "walkthrough"
+    ],
+    "api": [
+      "reference",
+      "function",
+      "method",
+      "class",
+      "api"
+    ],
+    "getting_started": [
+      "getting_started",
+      "install",
+      "introduction",
+      "setup",
+      "essential"
+    ],
+    "integration": [
+      "integration",
+      "mapping",
+      "anchor",
+      "batch",
+      "rpca",
+      "bridge"
+    ],
+    "spatial": [
+      "spatial",
+      "visium",
+      "xenium",
+      "imaging",
+      "10x_spatial"
+    ],
+    "multi_modal": [
+      "multiome",
+      "atac",
+      "protein",
+      "rna",
+      "assay",
+      "multi"
+    ],
+    "visualization": [
+      "plot",
+      "visual",
+      "dimplot",
+      "feature",
+      "vln",
+      "heatmap"
+    ],
+    "data_processing": [
+      "preprocessing",
+      "qc",
+      "normalization",
+      "scaling",
+      "sctransform"
+    ],
+    "analysis": [
+      "clustering",
+      "trajectory",
+      "pseudotime",
+      "differential",
+      "de"
+    ],
+    "advanced": [
+      "advanced",
+      "archive",
+      "development",
+      "extension",
+      "hashing"
+    ],
+    "workflow": [
+      "workflow",
+      "pipeline",
+      "commands",
+      "essential_commands"
+    ],
+    "data_io": [
+      "read",
+      "load",
+      "import",
+      "export",
+      "save",
+      "fetch"
+    ],
+    "quality_control": [
+      "qc",
+      "quality",
+      "filtering",
+      "metrics",
+      "doublet"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9110 --directory /Users/zhy/Desktop/downloaded_docs/seurat_satijalab_docs",
+    "精选核心文档：手动选取25个最重要的教程和API文档",
+    "包含BPCells、SCTransform、空间转录组学、多组学整合等关键功能",
+    "适用于单细胞RNA测序分析的完整R工具包",
+    "提供从基础入门到高级分析的完整工作流程",
+    "由于文档结构分散，采用直接指定关键文档的方式确保核心内容覆盖"
+  ]
+}

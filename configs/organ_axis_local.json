@@ -1,0 +1,55 @@
+{
+  "name": "organ-axis-local",
+  "description": "Organ Axis tutorial docs (local)",
+  "base_url": "http://127.0.0.1:9070/",
+  "start_urls": [
+    "http://127.0.0.1:9070/html/en_latest_Model%20application.html",
+    "http://127.0.0.1:9070/html/en_latest_Model%20formulation.html",
+    "http://127.0.0.1:9070/html/en_latest__sources_index.rst.txt.html",
+    "http://127.0.0.1:9070/html/en_latest_annotation_and_sampling.html",
+    "http://127.0.0.1:9070/html/en_latest_index.html",
+    "http://127.0.0.1:9070/html/en_latest_introduction.html"
+  ],
+  "selectors": {
+    "main_content": "div.document, article, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "tutorial": [
+      "Model",
+      "annotation",
+      "introduction"
+    ],
+    "references": [
+      "index"
+    ]
+  }
+}

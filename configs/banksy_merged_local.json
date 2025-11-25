@@ -1,0 +1,91 @@
+{
+  "name": "banksy-merged",
+  "description": "Combined Banksy notebooks and source code (deduplicated)",
+  "base_url": "http://127.0.0.1:9000/",
+  "start_urls": [
+    "http://127.0.0.1:9000/output/banksy_merged/references/notebooks_html/CODEX_B006_ascending.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/notebooks_html/CODEX_B012_tissue_segmentation.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/notebooks_html/DLPFC_concatenate_multisample.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/notebooks_html/DLPFC_harmony_multisample.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/notebooks_html/slideseqv1_analysis.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/notebooks_html/slideseqv2_analysis.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/notebooks_html/starmap_analysis.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/CODEX_B006.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/CODEX_B012.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/cluster_methods.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/cluster_utils.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/color_lists.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/csr_operations.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/embed_banksy.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/filter_utils.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/initialize_banksy.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/labels.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/load_data.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/main.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/pca.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/plot_banksy.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/plot_utils.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/plotting.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/preprocessing.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/refine_clusters.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/run_banksy.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/slideseq_ref_data.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/slideseqv1_analysis_py.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/slideseqv1_simplified.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/slideseqv2_analysis_py.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/slideseqv2_simplified.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/starmap_simplified.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/time_utils.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/umap_pca.html",
+    "http://127.0.0.1:9000/output/banksy_merged/references/code_html/umap_pca_2.html"
+  ],
+  "selectors": {
+    "main_content": "div.jp-Notebook, body",
+    "title": "h1, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "notebooks": [
+      "notebooks_html"
+    ],
+    "core_library": [
+      "code_html"
+    ],
+    "pipelines": [
+      "CODEX",
+      "slideseq",
+      "starmap"
+    ],
+    "utilities": [
+      "utils",
+      "analysis"
+    ]
+  }
+}

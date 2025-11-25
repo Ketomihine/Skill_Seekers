@@ -1,0 +1,47 @@
+{
+  "name": "palantir-docs-local",
+  "description": "Palantir 本地文档（en/latest）",
+  "base_url": "http://127.0.0.1:9170/",
+  "start_urls": [
+    "http://127.0.0.1:9170/en/latest/index.html",
+    "http://127.0.0.1:9170/en/latest/genindex.html",
+    "http://127.0.0.1:9170/en/latest/core.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, body",
+    "title": "h1, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {},
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9170 --directory /Users/zhy/Desktop/downloaded_docs/palantir_docs",
+    "抓取 en/latest 下所有 HTML，排除静态资源"
+  ]
+}

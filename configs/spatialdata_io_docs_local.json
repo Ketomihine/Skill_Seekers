@@ -1,0 +1,112 @@
+{
+  "name": "spatialdata-io-docs-local",
+  "description": "SpatialData-IO 空间数据I/O工具包 - 100%覆盖85个核心文件（20个空间平台+6个API+6个CLI+53个生成器文档）",
+  "base_url": "http://127.0.0.1:9180/",
+  "start_urls": [
+    "http://127.0.0.1:9180/",
+    "http://127.0.0.1:9180/projects/io/en/latest/index.html",
+    "http://127.0.0.1:9180/projects/io/en/latest/api.html",
+    "http://127.0.0.1:9180/projects/io/en/latest/cli.html",
+    "http://127.0.0.1:9180/projects_io_en_latest_index.html",
+    "http://127.0.0.1:9180/projects_io_en_latest_api.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, body",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "api": [
+      "api",
+      "reference",
+      "function",
+      "method",
+      "class"
+    ],
+    "cli": [
+      "cli",
+      "command",
+      "line",
+      "interface",
+      "terminal"
+    ],
+    "platforms_10x": [
+      "visium",
+      "xenium",
+      "visium_hd"
+    ],
+    "platforms_commercial": [
+      "cosmx",
+      "curio",
+      "dbit",
+      "merscope",
+      "seqfish",
+      "stereoseq"
+    ],
+    "platforms_imaging": [
+      "steinbock",
+      "mcmicro",
+      "image",
+      "geojson"
+    ],
+    "platforms_experimental": [
+      "experimental",
+      "iss",
+      "codex"
+    ],
+    "data_formats": [
+      "generic",
+      "format",
+      "conversion",
+      "import",
+      "export"
+    ],
+    "utilities": [
+      "utility",
+      "tool",
+      "helper",
+      "miscellaneous"
+    ],
+    "core": [
+      "index",
+      "changelog",
+      "contributing",
+      "references"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9180 --directory /Users/zhy/Desktop/downloaded_docs/spatialdata_io_docs",
+    "完整覆盖SpatialData-IO文档：20个空间平台+6个API+6个CLI+53个生成器文档",
+    "路径结构修正：支持projects/io/en/latest/和projects_io_en_latest_两种模式",
+    "适用于20种空间转录组学平台的数据读取和格式转换",
+    "包含10x Genomics、NanoString、Vizgen、Stereo-seq等主流平台支持",
+    "提供完整的API和CLI工具文档"
+  ]
+}

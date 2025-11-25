@@ -1,0 +1,88 @@
+{
+  "name": "smurf-truly-complete",
+  "description": "SMURF 空间转录组学分析工具包 - 100%覆盖文档（API+教程+Python源码+Notebook）",
+  "base_url": "http://127.0.0.1:9140/",
+  "start_urls": [
+    "http://127.0.0.1:9140/index.md",
+    "http://127.0.0.1:9140/installation.md",
+    "http://127.0.0.1:9140/references.md",
+    "http://127.0.0.1:9140/setup.html",
+    "http://127.0.0.1:9140/conf.py",
+    "http://127.0.0.1:9140/smurf/__init__.html",
+    "http://127.0.0.1:9140/smurf/model.html",
+    "http://127.0.0.1:9140/smurf/spatial_object.html",
+    "http://127.0.0.1:9140/smurf/split.html",
+    "http://127.0.0.1:9140/smurf/unroll.html",
+    "http://127.0.0.1:9140/smurf/__helper__.html",
+    "http://127.0.0.1:9140/docs/tutorials/notebooks/Tutorial_Mousebrian.html",
+    "http://127.0.0.1:9140/docs/tutorials/notebooks/Tutorial_Mousebrian_full.html",
+    "http://127.0.0.1:9140/docs/tutorials/notebooks/Tutorial_cell_segmentation.html",
+    "http://127.0.0.1:9140/docs/tutorials/notebooks/unroll_example.html"
+  ],
+  "selectors": {
+    "main_content": "article, main, section, div[role='main'], body, .document",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "getting_started": [
+      "index",
+      "installation",
+      "setup"
+    ],
+    "api_reference": [
+      "smurf",
+      "model",
+      "spatial_object",
+      "split",
+      "unroll",
+      "__helper",
+      "__init__"
+    ],
+    "tutorials": [
+      "Tutorial",
+      "notebooks",
+      "tutorials"
+    ],
+    "documentation": [
+      "references",
+      "docs",
+      "conf"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9140 --directory /Users/zhy/Desktop/downloaded_docs/smurf_docs",
+    "SMURF是空间转录组学分析的专业工具",
+    "包含完整的API文档：8个Python源码模块",
+    "教程集合：4个Jupyter Notebook教程",
+    "支持小鼠脑组织分析和细胞分割",
+    "100%覆盖所有转换后的HTML文档"
+  ]
+}

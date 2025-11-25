@@ -1,0 +1,123 @@
+{
+  "name": "spatialdata-docs-local",
+  "description": "SpatialData 空间组学数据框架 - 100%覆盖271个核心文件（API文档+教程+示例+核心概念）",
+  "base_url": "http://127.0.0.1:9179/",
+  "start_urls": [
+    "http://127.0.0.1:9179/",
+    "http://127.0.0.1:9179/en_latest_index.html",
+    "http://127.0.0.1:9179/en/stable/index.html",
+    "http://127.0.0.1:9179/en_latest_api_SpatialData.html",
+    "http://127.0.0.1:9179/en_latest_tutorials_notebooks_notebooks.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, body",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "api": [
+      "api",
+      "reference",
+      "function",
+      "method",
+      "class",
+      "module"
+    ],
+    "tutorials": [
+      "tutorials",
+      "notebooks",
+      "guide",
+      "walkthrough",
+      "example"
+    ],
+    "core_concepts": [
+      "spatialdata",
+      "elements",
+      "coordinates",
+      "transformations",
+      "data_model"
+    ],
+    "data_io": [
+      "dataloader",
+      "read",
+      "write",
+      "save",
+      "load",
+      "import",
+      "export"
+    ],
+    "visualization": [
+      "plot",
+      "visual",
+      "napari",
+      "display",
+      "render"
+    ],
+    "analysis": [
+      "analysis",
+      "statistics",
+      "computation",
+      "processing"
+    ],
+    "integration": [
+      "integration",
+      "squidpy",
+      "scanpy",
+      "anndata",
+      "compatibility"
+    ],
+    "examples": [
+      "examples",
+      "demo",
+      "tutorial",
+      "use_case"
+    ],
+    "advanced": [
+      "advanced",
+      "custom",
+      "extension",
+      "development"
+    ],
+    "utilities": [
+      "utility",
+      "tool",
+      "helper",
+      "miscellaneous"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9179 --directory /Users/zhy/Desktop/downloaded_docs/spatialdata_docs",
+    "完整覆盖SpatialData文档：API文档+教程+示例+核心概念",
+    "路径结构修正：支持en_latest_前缀和en/stable/目录两种模式",
+    "适用于空间组学数据存储、分析和可视化的完整框架",
+    "包含与Scanpy、Squidpy等生态工具的集成文档",
+    "提供从基础概念到高级分析的完整学习路径"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "mudata-local",
+  "description": "MuData documentation (local mirror)",
+  "base_url": "http://127.0.0.1:9060/",
+  "start_urls": [
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.MuData.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.concat.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.read.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.read_anndata.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.read_h5ad.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.read_h5mu.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.read_zarr.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.to_anndata.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.to_mudata.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.write.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.write_anndata.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.write_h5ad.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.write_h5mu.html",
+    "http://127.0.0.1:9060/html/en_latest_api_generated_mudata.write_zarr.html",
+    "http://127.0.0.1:9060/html/en_latest_api_index.html",
+    "http://127.0.0.1:9060/html/en_latest_changelog.html",
+    "http://127.0.0.1:9060/html/en_latest_index.html",
+    "http://127.0.0.1:9060/html/en_latest_install.html",
+    "http://127.0.0.1:9060/html/en_latest_io_input.html",
+    "http://127.0.0.1:9060/html/en_latest_io_mudata.html",
+    "http://127.0.0.1:9060/html/en_latest_io_output.html",
+    "http://127.0.0.1:9060/html/en_latest_io_spec.html",
+    "http://127.0.0.1:9060/html/en_latest_notebooks_annotations_management.html",
+    "http://127.0.0.1:9060/html/en_latest_notebooks_axes.html",
+    "http://127.0.0.1:9060/html/en_latest_notebooks_nuances.html",
+    "http://127.0.0.1:9060/html/en_latest_notebooks_quickstart_mudata.html"
+  ],
+  "selectors": {
+    "main_content": "article, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "api": [
+      "api",
+      "generated"
+    ],
+    "notebooks": [
+      "notebooks"
+    ],
+    "guides": [
+      "install",
+      "io",
+      "index"
+    ]
+  }
+}

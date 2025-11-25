@@ -1,0 +1,67 @@
+{
+  "name": "monocle3-local",
+  "description": "Monocle3 docs (local mirror)",
+  "base_url": "http://127.0.0.1:9130/",
+  "start_urls": [
+    "http://127.0.0.1:9130/html/contributors/index.html",
+    "http://127.0.0.1:9130/html/docs/additional/index.html",
+    "http://127.0.0.1:9130/html/docs/cicero/index.html",
+    "http://127.0.0.1:9130/html/docs/citations/index.html",
+    "http://127.0.0.1:9130/html/docs/clustering/index.html",
+    "http://127.0.0.1:9130/html/docs/differential/index.html",
+    "http://127.0.0.1:9130/html/docs/disk_based_matrix/index.html",
+    "http://127.0.0.1:9130/html/docs/getting_started/index.html",
+    "http://127.0.0.1:9130/html/docs/help/index.html",
+    "http://127.0.0.1:9130/html/docs/installation/index.html",
+    "http://127.0.0.1:9130/html/docs/introduction/index.html",
+    "http://127.0.0.1:9130/html/docs/projection/index.html",
+    "http://127.0.0.1:9130/html/docs/store_monocle_objects/index.html",
+    "http://127.0.0.1:9130/html/docs/trajectories/index.html",
+    "http://127.0.0.1:9130/html/docs/updates/index.html",
+    "http://127.0.0.1:9130/html/index.html",
+    "http://127.0.0.1:9130/html/papers/index.html"
+  ],
+  "selectors": {
+    "main_content": "article, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "guides": [
+      "docs"
+    ],
+    "papers": [
+      "papers"
+    ],
+    "contributors": [
+      "contributors"
+    ]
+  }
+}

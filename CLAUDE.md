@@ -694,3 +694,9 @@ The correct command uses the local `cli/package_skill.py` in the repository root
 - Output is cached and reusable
 - Enhancement is optional but highly recommended
 - All scraped data stored in `output/` (git-ignored)
+- 中文回答问题
+- 创建skill前 永远先判断config是否会所有文件都抓取学习
+- 创建skill前 永远先判断config文件是否会所有文件都抓取学习
+- 所有创建的skill都需要本地增强
+- 创建好的skills 需要拷贝至/Users/zhy/.claude/skills/ 下
+- 中文回答问题

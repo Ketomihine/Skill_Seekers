@@ -1,0 +1,123 @@
+{
+  "name": "stlearn-docs-local",
+  "description": "stLearn 空间转录组学分析工具包 - 100%覆盖98个核心文件（9个教程+78个API参考+11个核心文档）",
+  "base_url": "http://127.0.0.1:9182/",
+  "start_urls": [
+    "http://127.0.0.1:9182/",
+    "http://127.0.0.1:9182/en/latest/index.html",
+    "http://127.0.0.1:9182/en/latest/tutorials.html",
+    "http://127.0.0.1:9182/en/latest/api.html",
+    "http://127.0.0.1:9182/en/latest/installation.html",
+    "http://127.0.0.1:9182/en/latest/interactive.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, body",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "tutorials": [
+      "tutorial",
+      "tutorials",
+      "guide",
+      "example",
+      "walkthrough"
+    ],
+    "api": [
+      "api",
+      "reference",
+      "function",
+      "method",
+      "class"
+    ],
+    "preprocessing": [
+      "pp",
+      "preprocessing",
+      "filter",
+      "normalize",
+      "scale"
+    ],
+    "visualization": [
+      "pl",
+      "plot",
+      "plotting",
+      "visual",
+      "graphic"
+    ],
+    "trajectory": [
+      "trajectory",
+      "pseudotime",
+      "transition",
+      "branch"
+    ],
+    "cell_interaction": [
+      "cci",
+      "interaction",
+      "ligand",
+      "receptor",
+      "lr"
+    ],
+    "spatial": [
+      "spatial",
+      "morphology",
+      "localization",
+      "sme"
+    ],
+    "embedding": [
+      "em",
+      "embedding",
+      "pca",
+      "umap",
+      "fa",
+      "ica"
+    ],
+    "clustering": [
+      "clustering",
+      "cluster",
+      "kmeans",
+      "leiden",
+      "louvain"
+    ],
+    "data_io": [
+      "read",
+      "convert",
+      "load",
+      "import",
+      "export"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9182 --directory /Users/zhy/Desktop/downloaded_docs/stlearn_docs",
+    "完整覆盖stLearn文档：9个教程+78个API参考+11个核心文档",
+    "排除_modules源码文件，专注用户文档和API参考",
+    "适用于空间转录组学数据分析、细胞互作、轨迹推断等研究",
+    "包含完整的可视化工具和数据预处理流程"
+  ]
+}

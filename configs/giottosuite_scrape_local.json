@@ -1,0 +1,60 @@
+{
+  "name": "giottosuite-scrape-local",
+  "description": "Giotto Suite 本地镜像（gclass/gutils/gdata/giottosuite_com 等文档与参考）",
+  "base_url": "http://127.0.0.1:9163/",
+  "start_urls": [
+    "http://127.0.0.1:9163/index.html",
+    "http://127.0.0.1:9163/gclass/index.html",
+    "http://127.0.0.1:9163/gutils/index.html",
+    "http://127.0.0.1:9163/gdata/index.html",
+    "http://127.0.0.1:9163/giottosuite_com/index.html",
+    "http://127.0.0.1:9163/giottto_class/index.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, div.document, body",
+    "title": "h1, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "articles": [
+      "articles"
+    ],
+    "reference": [
+      "reference"
+    ],
+    "news": [
+      "news"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9163 --directory /Users/zhy/Desktop/downloaded_docs/giottosuite_scrape",
+    "目录包含 gclass/gutils/gdata/giottosuite_com/giottto_class 等文档；已排除静态资源，max_pages=1000 全量抓取"
+  ]
+}

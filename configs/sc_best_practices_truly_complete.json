@@ -1,0 +1,86 @@
+{
+  "name": "sc-best-practices-truly-complete",
+  "description": "单细胞分析最佳实践集合 - 100%覆盖文档（54个核心实践文件+353个图片资料）",
+  "base_url": "http://127.0.0.1:9172/",
+  "start_urls": [
+    "http://127.0.0.1:9172/",
+    "http://127.0.0.1:9172/index.html",
+    "http://127.0.0.1:9172/sc_docs/index.html",
+    "http://127.0.0.1:9172/sc_docs/preamble.html",
+    "http://127.0.0.1:9172/sc_docs/preprocessing_visualization_normalization.html",
+    "http://127.0.0.1:9172/sc_docs/conditions_differential_gene_expression.html",
+    "http://127.0.0.1:9172/sc_docs/multimodal_integration_paired_integration.html",
+    "http://127.0.0.1:9172/sc_docs/deconvolution_bulk_deconvolution.html",
+    "http://127.0.0.1:9172/sc_docs/mechanisms_gene_regulatory_networks.html",
+    "http://127.0.0.1:9172/sc_docs/air_repertoire_ir_profiling.html",
+    "http://127.0.0.1:9172/sc_docs/air_repertoire_specificity.html",
+    "http://127.0.0.1:9172/sc_docs/surface_protein_quality_control.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, div[role='main'], body, .document",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "preprocessing": [
+      "preprocessing",
+      "visualization",
+      "normalization",
+      "quality_control"
+    ],
+    "analysis": [
+      "conditions",
+      "differential",
+      "deconvolution",
+      "mechanisms"
+    ],
+    "multimodal": [
+      "multimodal",
+      "integration",
+      "paired"
+    ],
+    "specialized": [
+      "air_repertoire",
+      "surface_protein",
+      "gene_regulatory"
+    ],
+    "images": [
+      "_images_"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9172 --directory /Users/zhy/Desktop/downloaded_docs/sc_best_practices",
+    "包含54个核心最佳实践HTML文件",
+    "包含353个图片和可视化资料HTML文件",
+    "总计407个单细胞分析实践文档",
+    "涵盖预处理、差异分析、多模态整合、免疫组库等专业领域",
+    "100%覆盖所有sc_best_practices文档"
+  ]
+}

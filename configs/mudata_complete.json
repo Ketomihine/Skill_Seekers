@@ -1,0 +1,159 @@
+{
+  "name": "mudata-complete",
+  "description": "MuData 多模态数据分析工具包 - 100%覆盖文档（API+教程+IO指南+核心功能）",
+  "base_url": "http://127.0.0.1:9060/",
+  "start_urls": [
+    "http://127.0.0.1:9060/en_latest_index.html",
+    "http://127.0.0.1:9060/en_latest_api_index.html",
+    "http://127.0.0.1:9060/en_latest_changelog.html",
+    "http://127.0.0.1:9060/en_latest_install.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.MuData.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.concat.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.read.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.read_anndata.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.read_h5ad.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.read_h5mu.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.read_zarr.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.to_anndata.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.to_mudata.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.write.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.write_anndata.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.write_h5ad.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.write_h5mu.html",
+    "http://127.0.0.1:9060/en_latest_api_generated_mudata.write_zarr.html",
+    "http://127.0.0.1:9060/en_latest_io_input.html",
+    "http://127.0.0.1:9060/en_latest_io_mudata.html",
+    "http://127.0.0.1:9060/en_latest_io_output.html",
+    "http://127.0.0.1:9060/en_latest_io_spec.html",
+    "http://127.0.0.1:9060/en_latest_notebooks_quickstart_mudata.html",
+    "http://127.0.0.1:9060/en_latest_notebooks_annotations_management.html",
+    "http://127.0.0.1:9060/en_latest_notebooks_axes.html",
+    "http://127.0.0.1:9060/en_latest_notebooks_nuances.html",
+    "http://127.0.0.1:9060/en/latest/api/mu.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.MuData.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.concat.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.read_h5mu.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.read_h5ad.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.read.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.read_anndata.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.read_zarr.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.to_mudata.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.to_anndata.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.write.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.write_h5mu.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.write_h5ad.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.write_zarr.html",
+    "http://127.0.0.1:9060/en/latest/api/mudata.write_anndata.html",
+    "http://127.0.0.1:9060/en/latest/io/io/input.html",
+    "http://127.0.0.1:9060/en/latest/io/io/mudata.html",
+    "http://127.0.0.1:9060/en/latest/io/io/output.html",
+    "http://127.0.0.1:9060/en/latest/io/io/spec.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/annotations_management.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/axes.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/nuances.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/quickstart_mudata.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/rna_velocity.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/space.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/concat.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/merge.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/scale.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/transform.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/plotting.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/neighborhoods.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/linear_models.html",
+    "http://127.0.0.1:9060/en/latest/notebooks/notebooks/linear_models_omics.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, div[role='main'], body",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "getting_started": [
+      "index",
+      "install",
+      "quickstart",
+      "introduction",
+      "getting_started"
+    ],
+    "tutorials": [
+      "notebooks",
+      "tutorial",
+      "example",
+      "guide"
+    ],
+    "api": [
+      "api",
+      "generated",
+      "method",
+      "function",
+      "class",
+      "reference"
+    ],
+    "io": [
+      "io",
+      "input",
+      "output",
+      "read",
+      "write",
+      "spec"
+    ],
+    "data_structures": [
+      "mudata",
+      "concat",
+      "merge",
+      "transform",
+      "scale"
+    ],
+    "analysis": [
+      "plotting",
+      "neighborhoods",
+      "linear_models",
+      "rna_velocity",
+      "space"
+    ],
+    "advanced": [
+      "annotations",
+      "axes",
+      "nuances",
+      "transform",
+      "advanced"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9060 --directory /Users/zhy/Desktop/downloaded_docs/mudata_docs",
+    "MuData是用于多模态数据分析的Python工具包",
+    "支持多种数据格式：AnnData、H5AD、H5MU、Zarr等",
+    "提供完整的数据读取、写入、转换和分析功能",
+    "包含丰富的教程和API文档，涵盖从基础到高级的所有功能",
+    "适用于单细胞多组学、空间转录组学等多模态数据分析",
+    "100%覆盖所有55个文档文件（27个根目录+28个子目录文件）"
+  ]
+}

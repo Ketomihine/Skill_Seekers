@@ -1,0 +1,113 @@
+{
+  "name": "liana-py-local",
+  "description": "liana-py improved docs (local mirror)",
+  "base_url": "http://127.0.0.1:9050/",
+  "start_urls": [
+    "http://127.0.0.1:9050/html/en_latest__sources_index.md.html",
+    "http://127.0.0.1:9050/html/en_latest_api.html",
+    "http://127.0.0.1:9050/html/en_latest_changelog.html",
+    "http://127.0.0.1:9050/html/en_latest_contributing.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.MistyData.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.bivariate.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.build_prior_network.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.cellchat.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.cellphonedb.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.connectome.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.estimate_metalinks.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.find_causalnet.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.genericMistyData.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.geometric_mean.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.logfc.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.lrMistyData.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.natmi.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.rank_aggregate.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.method.singlecellsignalr.__call__.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.multi.adata_to_views.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.multi.df_to_lr.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.multi.estimate_elbow.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.multi.lrs_to_views.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.multi.nmf.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.multi.to_tensor_c2c.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.plotting.connectivity.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.plotting.contributions.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.plotting.dotplot.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.plotting.dotplot_by_sample.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.plotting.interactions.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.plotting.target_metrics.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.plotting.tileplot.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.resource.describe_metalinks.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.resource.explode_complexes.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.resource.generate_lr_geneset.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.resource.get_metalinks.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.resource.get_metalinks_values.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.resource.select_resource.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.resource.show_resources.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.utils.get_factor_scores.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.utils.get_variable_loadings.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.utils.interpolate_adata.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.utils.mdata_to_anndata.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.utils.neg_to_zero.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.utils.obsm_to_adata.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.utils.spatial_neighbors.html",
+    "http://127.0.0.1:9050/html/en_latest_generated_liana.utils.zi_minmax.html",
+    "http://127.0.0.1:9050/html/en_latest_index.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_basic_usage.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_bivariate.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_index.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_liana_c2c.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_misty.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_mofacellular.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_mofatalk.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_prior_knowledge.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_sc_multi.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_sma.html",
+    "http://127.0.0.1:9050/html/en_latest_notebooks_targeted.html",
+    "http://127.0.0.1:9050/html/en_latest_references.html"
+  ],
+  "selectors": {
+    "main_content": "article, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "notebooks": [
+      "notebooks"
+    ],
+    "api": [
+      "generated",
+      "api"
+    ],
+    "guides": [
+      "guide",
+      "index",
+      "changelog"
+    ]
+  }
+}

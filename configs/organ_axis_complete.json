@@ -1,0 +1,76 @@
+{
+  "name": "organ-axis-complete",
+  "description": "Organ Axis tutorial docs - 100%覆盖文档（模型应用+公式+注释采样+教程)",
+  "base_url": "http://127.0.0.1:9070/",
+  "start_urls": [
+    "http://127.0.0.1:9070/en_latest__sources_index.rst.txt.html",
+    "http://127.0.0.1:9070/en_latest_annotation_and_sampling.html",
+    "http://127.0.0.1:9070/en_latest_index.html",
+    "http://127.0.0.1:9070/en_latest_introduction.html",
+    "http://127.0.0.1:9070/en_latest_Model%20application.html",
+    "http://127.0.0.1:9070/en_latest_Model%20formulation.html",
+    "http://127.0.0.1:9070/en/latest/annotation_and_sampling.html",
+    "http://127.0.0.1:9070/en/latest/genindex.html",
+    "http://127.0.0.1:9070/en/latest/index.html",
+    "http://127.0.0.1:9070/en/latest/introduction.html",
+    "http://127.0.0.1:9070/en/latest/Model%20application.html",
+    "http://127.0.0.1:9070/en/latest/Model%20formulation.html",
+    "http://127.0.0.1:9070/en/latest/search.html"
+  ],
+  "selectors": {
+    "main_content": "div.document, article, main, body",
+    "title": "h1, h2",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "getting_started": [
+      "index",
+      "introduction"
+    ],
+    "tutorials": [
+      "Model",
+      "annotation",
+      "sampling",
+      "tutorial"
+    ],
+    "references": [
+      "genindex",
+      "search",
+      "sources"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9070 --directory /Users/zhy/Desktop/downloaded_docs/organ_axis_tutorial_docs",
+    "Organ Axis是器官轴建模的教程文档",
+    "包含模型应用和公式推导的完整教程",
+    "涵盖注释和采样方法",
+    "100%覆盖所有13个文档文件（6个根目录+7个子目录文件）"
+  ]
+}

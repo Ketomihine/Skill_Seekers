@@ -1,0 +1,140 @@
+{
+  "name": "scvitools-docs-complete",
+  "description": "scvi-tools 深度学习单细胞分析工具包 - 100%覆盖文档（用户指南+API参考+教程+示例）",
+  "base_url": "http://127.0.0.1:9176/",
+  "start_urls": [
+    "http://127.0.0.1:9176/en/stable/index.html",
+    "http://127.0.0.1:9176/en/stable/installation.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/index.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/index.html",
+    "http://127.0.0.1:9176/en/stable/api/index.html",
+    "http://127.0.0.1:9176/en/stable/faq.html",
+    "http://127.0.0.1:9176/en/stable/references.html",
+    "http://127.0.0.1:9176/en/stable/changelog.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/getting_started.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/data.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/model_library.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/linear_scvi.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/totalvi.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/multivi.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/scanvi.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/solo.html",
+    "http://127.0.0.1:9176/en/stable/user_guide/harmonization.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/notes_on_scvi_tools.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/scvi_tools_tutorial.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/linear_scvi_tutorial.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/totalvi_tutorial.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/multivi_tutorial.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/scanvi_tutorial.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/solo_tutorial.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/harmonization_tutorial.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/seed_tutorial.html",
+    "http://127.0.0.1:9176/en/stable/tutorials/notebook.html",
+    "http://127.0.0.1:9176/en/stable/api/reference.html",
+    "http://127.0.0.1:9176/en/stable/api/models.html",
+    "http://127.0.0.1:9176/en/stable/api/data.html",
+    "http://127.0.0.1:9176/en/stable/api/tools.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, section, div[role='main'], body, .document",
+    "title": "h1, h2, title",
+    "code_blocks": "pre, code, div.highlight pre, .highlight, .sourceCode, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      "en/stable/",
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "user_guide": [
+      "user_guide",
+      "guide",
+      "getting_started",
+      "installation",
+      "setup",
+      "introduction"
+    ],
+    "tutorials": [
+      "tutorial",
+      "tutorials",
+      "example",
+      "notebook",
+      "walkthrough"
+    ],
+    "api": [
+      "api",
+      "reference",
+      "function",
+      "method",
+      "class",
+      "module"
+    ],
+    "models": [
+      "model",
+      "models",
+      "scvi",
+      "scanvi",
+      "totalvi",
+      "multivi",
+      "linear",
+      "solo",
+      "vae"
+    ],
+    "data": [
+      "data",
+      "dataset",
+      "preprocessing",
+      "normalization",
+      "quality_control",
+      "ann_data"
+    ],
+    "analysis": [
+      "analysis",
+      "clustering",
+      "differential",
+      "trajectory",
+      "integration",
+      "harmonization"
+    ],
+    "advanced": [
+      "advanced",
+      "custom",
+      "training",
+      "optimization",
+      "developer",
+      "seed"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9176 --directory /Users/zhy/Desktop/downloaded_docs/scvitools_docs",
+    "scvi-tools是专门用于单细胞RNA测序数据的深度学习工具包",
+    "包含scVI、scANVI、totalVI、MultiVI、SOLo、linear-scVI等核心模型",
+    "支持批次校正、数据整合、差异表达分析、轨迹推断、双细胞检测",
+    "提供完整的Python API和Jupyter Notebook教程示例",
+    "适用于大规模单细胞数据集的深度学习分析",
+    "100%覆盖en/stable目录下的所有核心文档和教程"
+  ]
+}

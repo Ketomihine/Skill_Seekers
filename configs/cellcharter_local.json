@@ -1,0 +1,89 @@
+{
+  "name": "cellcharter-local",
+  "description": "CellCharter 本地离线文档 (Sphinx 构建), 从下载目录启动 HTTP 服务后抓取",
+  "base_url": "http://127.0.0.1:9150/",
+  "start_urls": [
+    "http://127.0.0.1:9150/en/latest/index.html",
+    "http://127.0.0.1:9150/en/latest/api.html",
+    "http://127.0.0.1:9150/en/latest/graph.html",
+    "http://127.0.0.1:9150/en/latest/plotting.html",
+    "http://127.0.0.1:9150/en/latest/tools.html",
+    "http://127.0.0.1:9150/en/latest/notebooks/cosmx_human_nsclc.html",
+    "http://127.0.0.1:9150/en/latest/notebooks/codex_mouse_spleen.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.gr.aggregate_neighbors.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.gr.connected_components.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.gr.diff_nhood_enrichment.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.gr.enrichment.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.gr.nhood_enrichment.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.gr.remove_intra_cluster_links.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.gr.remove_long_links.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.pl.autok_stability.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.pl.boundaries.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.pl.diff_nhood_enrichment.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.pl.enrichment.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.pl.nhood_enrichment.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.pl.proportion.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.pl.shape_metrics.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.tl.boundaries.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.tl.Cluster.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.tl.ClusterAutoK.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.tl.curl.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.tl.elongation.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.tl.linearity.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.tl.purity.html",
+    "http://127.0.0.1:9150/en/latest/generated/cellcharter.tl.TRVAE.html",
+    "http://127.0.0.1:9150/en/latest/genindex.html",
+    "http://127.0.0.1:9150/en/latest/search.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, body",
+    "title": "h1, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {
+    "tutorials": [
+      "notebooks"
+    ],
+    "api": [
+      "generated",
+      "api"
+    ],
+    "guides": [
+      "plotting",
+      "tools"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9150 --directory /Users/zhy/Desktop/downloaded_docs/cellcharter_docs",
+    "保持目录结构为 /en/latest/...，否则需同步更新 base_url 和 start_urls",
+    "完整覆盖31个HTML文件：7个主要页面 + 2个notebooks + 22个API文档",
+    "分类：tutorials（notebooks）、api（generated/下22个函数）、guides（graph/plotting/tools）"
+  ]
+}

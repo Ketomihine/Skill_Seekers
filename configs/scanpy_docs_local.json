@@ -1,0 +1,48 @@
+{
+  "name": "scanpy-docs-local",
+  "description": "Scanpy 本地文档（全量 HTML）",
+  "base_url": "http://127.0.0.1:9173/",
+  "start_urls": [
+    "http://127.0.0.1:9173/",
+    "http://127.0.0.1:9173/index.html",
+    "http://127.0.0.1:9173/en/latest/index.html",
+    "http://127.0.0.1:9173/html/index.html"
+  ],
+  "selectors": {
+    "main_content": "main, article, body",
+    "title": "h1, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.05,
+  "max_pages": 1000,
+  "categories": {},
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9173 --directory /Users/zhy/Desktop/downloaded_docs/scanpy_docs",
+    "含 en/latest 或 html/ 结构，统一按 .html 全量抓取"
+  ]
+}

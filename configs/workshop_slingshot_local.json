@@ -1,0 +1,80 @@
+{
+  "name": "workshop-slingshot-local",
+  "description": "Slingshort 轨迹推断完整教程 - 100%覆盖1个核心教程文档（包含R代码示例、数据预处理、轨迹分析、可视化等完整工作流程）",
+  "base_url": "http://127.0.0.1:9184/",
+  "start_urls": [
+    "http://127.0.0.1:9184/slingshot.html"
+  ],
+  "selectors": {
+    "main_content": "body, main, article, section",
+    "title": "h1, h2, title",
+    "code_blocks": "div.highlight pre, .highlight pre, .sourceCode, pre, code, div.nbinput div.input_area pre, div.nboutput pre, .jp-Notebook pre, .cell_input pre"
+  },
+  "url_patterns": {
+    "include": [
+      ".html"
+    ],
+    "exclude": [
+      "_static",
+      "_images",
+      "_downloads",
+      "_sources",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".svg",
+      ".ico",
+      ".pdf",
+      ".txt",
+      ".css",
+      ".js",
+      ".rst",
+      "search.html",
+      "genindex.html",
+      "py-modindex.html"
+    ]
+  },
+  "rate_limit": 0.1,
+  "max_pages": 1000,
+  "categories": {
+    "tutorial": [
+      "slingshot",
+      "workshop",
+      "tutorial",
+      "intro",
+      "getting_started"
+    ],
+    "data_preprocessing": [
+      "preprocessing",
+      "data",
+      "qc",
+      "filter",
+      "normalize"
+    ],
+    "trajectory_analysis": [
+      "trajectory",
+      "inference",
+      "pseudotime",
+      "lineage"
+    ],
+    "visualization": [
+      "plot",
+      "visual",
+      "plotting",
+      "graph"
+    ],
+    "methods": [
+      "method",
+      "algorithm",
+      "approach",
+      "technique"
+    ]
+  },
+  "notes": [
+    "在下载目录起服务：python3 -m http.server 9184 --directory /Users/zhy/Desktop/downloaded_docs/workshop_slingshot",
+    "完整覆盖Slingshot教程：包含R代码示例、数据预处理、轨迹分析、可视化等完整工作流程",
+    "适用于单细胞RNA-seq轨迹推断分析、伪时间排序、细胞命运预测等研究",
+    "文档大小：2.6MB，包含完整的教程内容和代码示例"
+  ]
+}
